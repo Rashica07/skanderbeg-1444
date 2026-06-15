@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.3",
+	"Category": "Action",
+	"Description": "A high-end, bleak, third-person tactical action-stealth game set in 15th-century Albania",
+	"Modules": [
+		{
+			"Name": "Skanderbeg1444",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Windows",
+				"Mac",
+				"Linux"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "NativizeBlueprintPlugin",
+			"Enabled": false
+		}
+	]
+}

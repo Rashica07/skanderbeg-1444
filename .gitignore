@@ -1,0 +1,38 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Build files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Generated files
+DerivedDataCache/
+*.o
+*.a
+*.lib
+*.exe
+*.dll
+*.dylib
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User-specific
+**/UE4Editor.ini
+**/Engine.ini
